@@ -4,8 +4,8 @@
  "posts": [
   {
    "nr": "01",
-   "datum": "2027-01-03",
-   "uhrzeit": "18:00",
+   "datum": "2026-12-31",
+   "uhrzeit": "20:58",
    "typ": "slider",
    "titel": "Die 60-30-10-Regel",
    "dateien": [
@@ -20,8 +20,8 @@
   },
   {
    "nr": "02",
-   "datum": "2027-01-03",
-   "uhrzeit": "18:05",
+   "datum": "2026-12-31",
+   "uhrzeit": "20:59",
    "typ": "slider",
    "titel": "Von kühl zu gemütlich",
    "dateien": [
@@ -36,8 +36,8 @@
   },
   {
    "nr": "03",
-   "datum": "2027-01-03",
-   "uhrzeit": "18:10",
+   "datum": "2026-12-31",
+   "uhrzeit": "21:00",
    "typ": "reel",
    "titel": "Vorstellung",
    "dateien": [
@@ -48,7 +48,7 @@
   },
   {
    "nr": "04",
-   "datum": "2027-01-04",
+   "datum": "2027-01-02",
    "uhrzeit": "18:30",
    "typ": "reel",
    "titel": "Bilder richtig aufhängen",
@@ -60,7 +60,7 @@
   },
   {
    "nr": "05",
-   "datum": "2027-01-06",
+   "datum": "2027-01-04",
    "uhrzeit": "18:30",
    "typ": "slider",
    "titel": "Bilder richtig aufhängen",
