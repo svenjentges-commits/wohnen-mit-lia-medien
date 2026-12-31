@@ -1,0 +1,314 @@
+{
+ "instagram_user_id": "17841454819507569",
+ "zeitzone": "Europe/Berlin",
+ "posts": [
+  {
+   "nr": "01",
+   "datum": "2027-01-03",
+   "uhrzeit": "18:00",
+   "typ": "slider",
+   "titel": "Die 60-30-10-Regel",
+   "dateien": [
+    "posts/01_slider_die-60-30-10-regel/regel_1.jpg",
+    "posts/01_slider_die-60-30-10-regel/regel_2.jpg",
+    "posts/01_slider_die-60-30-10-regel/regel_3.jpg",
+    "posts/01_slider_die-60-30-10-regel/regel_4.jpg",
+    "posts/01_slider_die-60-30-10-regel/regel_5.jpg"
+   ],
+   "caption": "posts/01_slider_die-60-30-10-regel/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "02",
+   "datum": "2027-01-03",
+   "uhrzeit": "18:05",
+   "typ": "slider",
+   "titel": "Von kühl zu gemütlich",
+   "dateien": [
+    "posts/02_slider_von-kuehl-zu-gemuetlich/gemuetlich_1.jpg",
+    "posts/02_slider_von-kuehl-zu-gemuetlich/gemuetlich_2.jpg",
+    "posts/02_slider_von-kuehl-zu-gemuetlich/gemuetlich_3.jpg",
+    "posts/02_slider_von-kuehl-zu-gemuetlich/gemuetlich_4.jpg",
+    "posts/02_slider_von-kuehl-zu-gemuetlich/gemuetlich_5.jpg"
+   ],
+   "caption": "posts/02_slider_von-kuehl-zu-gemuetlich/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "03",
+   "datum": "2027-01-03",
+   "uhrzeit": "18:10",
+   "typ": "reel",
+   "titel": "Vorstellung",
+   "dateien": [
+    "posts/03_reel_vorstellung/wohnen_mit_lia_vorstellung.mp4"
+   ],
+   "caption": "posts/03_reel_vorstellung/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "04",
+   "datum": "2027-01-04",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Bilder richtig aufhängen",
+   "dateien": [
+    "posts/04_reel_bilder-richtig-aufhaengen/01_bilder_aufhaengen.mp4"
+   ],
+   "caption": "posts/04_reel_bilder-richtig-aufhaengen/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "05",
+   "datum": "2027-01-06",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Bilder richtig aufhängen",
+   "dateien": [
+    "posts/05_slider_bilder-richtig-aufhaengen/bilder_1.jpg",
+    "posts/05_slider_bilder-richtig-aufhaengen/bilder_2.jpg",
+    "posts/05_slider_bilder-richtig-aufhaengen/bilder_3.jpg",
+    "posts/05_slider_bilder-richtig-aufhaengen/bilder_4.jpg",
+    "posts/05_slider_bilder-richtig-aufhaengen/bilder_5.jpg"
+   ],
+   "caption": "posts/05_slider_bilder-richtig-aufhaengen/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "06",
+   "datum": "2027-01-07",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Sofa oder Sessel?",
+   "dateien": [
+    "posts/06_reel_sofa-oder-sessel/sofa_oder_sessel_original.mp4"
+   ],
+   "caption": "posts/06_reel_sofa-oder-sessel/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "07",
+   "datum": "2027-01-08",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Sofa oder Sessel?",
+   "dateien": [
+    "posts/07_slider_sofa-oder-sessel/sofa_sessel_1.jpg",
+    "posts/07_slider_sofa-oder-sessel/sofa_sessel_2.jpg",
+    "posts/07_slider_sofa-oder-sessel/sofa_sessel_3.jpg",
+    "posts/07_slider_sofa-oder-sessel/sofa_sessel_4.jpg",
+    "posts/07_slider_sofa-oder-sessel/sofa_sessel_5.jpg"
+   ],
+   "caption": "posts/07_slider_sofa-oder-sessel/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "08",
+   "datum": "2027-01-10",
+   "uhrzeit": "11:00",
+   "typ": "reel",
+   "titel": "Die 60-30-10-Regel",
+   "dateien": [
+    "posts/08_reel_die-60-30-10-regel/regel_60_30_10_original.mp4"
+   ],
+   "caption": "posts/08_reel_die-60-30-10-regel/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "09",
+   "datum": "2027-01-11",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Die richtige Teppichgröße",
+   "dateien": [
+    "posts/09_reel_die-richtige-teppichgroesse/02_teppichgroesse.mp4"
+   ],
+   "caption": "posts/09_reel_die-richtige-teppichgroesse/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "10",
+   "datum": "2027-01-13",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Die richtige Teppichgröße",
+   "dateien": [
+    "posts/10_slider_die-richtige-teppichgroesse/teppich_1.jpg",
+    "posts/10_slider_die-richtige-teppichgroesse/teppich_2.jpg",
+    "posts/10_slider_die-richtige-teppichgroesse/teppich_3.jpg",
+    "posts/10_slider_die-richtige-teppichgroesse/teppich_4.jpg",
+    "posts/10_slider_die-richtige-teppichgroesse/teppich_5.jpg"
+   ],
+   "caption": "posts/10_slider_die-richtige-teppichgroesse/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "11",
+   "datum": "2027-01-14",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Vorhangstange richtig platzieren",
+   "dateien": [
+    "posts/11_reel_vorhangstange-richtig-platzieren/03_vorhangstange.mp4"
+   ],
+   "caption": "posts/11_reel_vorhangstange-richtig-platzieren/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "12",
+   "datum": "2027-01-16",
+   "uhrzeit": "11:00",
+   "typ": "slider",
+   "titel": "Vorhangstange richtig platzieren",
+   "dateien": [
+    "posts/12_slider_vorhangstange-richtig-platzieren/vorhang_1.jpg",
+    "posts/12_slider_vorhangstange-richtig-platzieren/vorhang_2.jpg",
+    "posts/12_slider_vorhangstange-richtig-platzieren/vorhang_3.jpg",
+    "posts/12_slider_vorhangstange-richtig-platzieren/vorhang_4.jpg",
+    "posts/12_slider_vorhangstange-richtig-platzieren/vorhang_5.jpg"
+   ],
+   "caption": "posts/12_slider_vorhangstange-richtig-platzieren/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "13",
+   "datum": "2027-01-17",
+   "uhrzeit": "11:00",
+   "typ": "reel",
+   "titel": "3 Tricks für einen kleinen Flur",
+   "dateien": [
+    "posts/13_reel_3-tricks-fuer-einen-kleinen-flur/04_kleiner_flur.mp4"
+   ],
+   "caption": "posts/13_reel_3-tricks-fuer-einen-kleinen-flur/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "14",
+   "datum": "2027-01-19",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "3 Tricks für einen kleinen Flur",
+   "dateien": [
+    "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/flur_1.jpg",
+    "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/flur_2.jpg",
+    "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/flur_3.jpg",
+    "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/flur_4.jpg",
+    "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/flur_5.jpg"
+   ],
+   "caption": "posts/14_slider_3-tricks-fuer-einen-kleinen-flur/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "15",
+   "datum": "2027-01-20",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Deko-Detox für den Januar",
+   "dateien": [
+    "posts/15_reel_deko-detox-fuer-den-januar/05_deko_detox.mp4"
+   ],
+   "caption": "posts/15_reel_deko-detox-fuer-den-januar/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "16",
+   "datum": "2027-01-22",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Deko-Detox für den Januar",
+   "dateien": [
+    "posts/16_slider_deko-detox-fuer-den-januar/deko_detox_1.jpg",
+    "posts/16_slider_deko-detox-fuer-den-januar/deko_detox_2.jpg",
+    "posts/16_slider_deko-detox-fuer-den-januar/deko_detox_3.jpg",
+    "posts/16_slider_deko-detox-fuer-den-januar/deko_detox_4.jpg",
+    "posts/16_slider_deko-detox-fuer-den-januar/deko_detox_5.jpg"
+   ],
+   "caption": "posts/16_slider_deko-detox-fuer-den-januar/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "17",
+   "datum": "2027-01-24",
+   "uhrzeit": "11:00",
+   "typ": "reel",
+   "titel": "Die Dreier-Regel für den Couchtisch",
+   "dateien": [
+    "posts/17_reel_die-dreier-regel-fuer-den-couchtisch/06_couchtisch_dreier.mp4"
+   ],
+   "caption": "posts/17_reel_die-dreier-regel-fuer-den-couchtisch/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "18",
+   "datum": "2027-01-26",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Die Dreier-Regel für den Couchtisch",
+   "dateien": [
+    "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/couchtisch_1.jpg",
+    "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/couchtisch_2.jpg",
+    "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/couchtisch_3.jpg",
+    "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/couchtisch_4.jpg",
+    "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/couchtisch_5.jpg"
+   ],
+   "caption": "posts/18_slider_die-dreier-regel-fuer-den-couchtisch/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "19",
+   "datum": "2027-01-29",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Den Spiegel richtig platzieren",
+   "dateien": [
+    "posts/19_reel_den-spiegel-richtig-platzieren/07_spiegel.mp4"
+   ],
+   "caption": "posts/19_reel_den-spiegel-richtig-platzieren/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "20",
+   "datum": "2027-01-31",
+   "uhrzeit": "11:00",
+   "typ": "slider",
+   "titel": "Den Spiegel richtig platzieren",
+   "dateien": [
+    "posts/20_slider_den-spiegel-richtig-platzieren/spiegel_1.jpg",
+    "posts/20_slider_den-spiegel-richtig-platzieren/spiegel_2.jpg",
+    "posts/20_slider_den-spiegel-richtig-platzieren/spiegel_3.jpg",
+    "posts/20_slider_den-spiegel-richtig-platzieren/spiegel_4.jpg",
+    "posts/20_slider_den-spiegel-richtig-platzieren/spiegel_5.jpg"
+   ],
+   "caption": "posts/20_slider_den-spiegel-richtig-platzieren/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "21",
+   "datum": "2027-02-02",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Dein Gartenplan in drei Zonen",
+   "dateien": [
+    "posts/21_reel_dein-gartenplan-in-drei-zonen/08_gartenplan.mp4"
+   ],
+   "caption": "posts/21_reel_dein-gartenplan-in-drei-zonen/caption.txt",
+   "freigegeben": false
+  },
+  {
+   "nr": "22",
+   "datum": "2027-02-04",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Dein Gartenplan in drei Zonen",
+   "dateien": [
+    "posts/22_slider_dein-gartenplan-in-drei-zonen/garten_1.jpg",
+    "posts/22_slider_dein-gartenplan-in-drei-zonen/garten_2.jpg",
+    "posts/22_slider_dein-gartenplan-in-drei-zonen/garten_3.jpg",
+    "posts/22_slider_dein-gartenplan-in-drei-zonen/garten_4.jpg",
+    "posts/22_slider_dein-gartenplan-in-drei-zonen/garten_5.jpg"
+   ],
+   "caption": "posts/22_slider_dein-gartenplan-in-drei-zonen/caption.txt",
+   "freigegeben": false
+  }
+ ]
+}
