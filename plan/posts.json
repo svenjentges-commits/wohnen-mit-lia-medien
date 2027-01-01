@@ -319,6 +319,102 @@
    ],
    "caption": "posts/22_slider_dein-gartenplan-in-drei-zonen/caption.txt",
    "freigegeben": false
+  },
+  {
+   "nr": "23",
+   "datum": "2027-02-06",
+   "uhrzeit": "11:00",
+   "typ": "reel",
+   "titel": "3 Lichtebenen für gemütliche Abende",
+   "dateien": [
+    "posts/23_reel_licht/10_licht.mp4"
+   ],
+   "caption": "posts/23_reel_licht/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Stell die Stehlampe schräg hinter das Sofa statt daneben – so fällt das Licht über die Schulter, perfekt zum Lesen. Wo steht deine Lieblingslampe?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "24",
+   "datum": "2027-02-08",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "3 Lichtebenen (Slider)",
+   "dateien": [
+    "posts/24_slider_licht/licht_1.jpg",
+    "posts/24_slider_licht/licht_2.jpg",
+    "posts/24_slider_licht/licht_3.jpg",
+    "posts/24_slider_licht/licht_4.jpg",
+    "posts/24_slider_licht/licht_5.jpg"
+   ],
+   "caption": "posts/24_slider_licht/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Lampen mit Dimmer oder smarte Leuchtmittel machen aus einem Licht gleich zwei Stimmungen – hell zum Aufräumen, gedimmt zum Entspannen. Hast du schon eine dimmbare Lampe?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "25",
+   "datum": "2027-02-10",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Dreiecksregel fürs Regal",
+   "dateien": [
+    "posts/25_reel_regal/11_regal.mp4"
+   ],
+   "caption": "posts/25_reel_regal/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Fang mit dem Ausräumen an – alles raus, dann zuerst die Bücher zurück, danach die Deko. So siehst du sofort, was zu viel ist. Wie voll ist dein Regal gerade?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "26",
+   "datum": "2027-02-12",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Dreiecksregel (Slider)",
+   "dateien": [
+    "posts/26_slider_regal/regal_1.jpg",
+    "posts/26_slider_regal/regal_2.jpg",
+    "posts/26_slider_regal/regal_3.jpg",
+    "posts/26_slider_regal/regal_4.jpg",
+    "posts/26_slider_regal/regal_5.jpg"
+   ],
+   "caption": "posts/26_slider_regal/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Die Dreiecksregel klappt auch auf dem Sideboard oder der Fensterbank – hoch, mittel, niedrig nebeneinander. Wo probierst du sie zuerst aus?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "27",
+   "datum": "2027-02-14",
+   "uhrzeit": "11:00",
+   "typ": "reel",
+   "titel": "Kleine Wohnung größer wirken lassen",
+   "dateien": [
+    "posts/27_reel_kleine-wohnung/12_kleine_wohnung.mp4"
+   ],
+   "caption": "posts/27_reel_kleine-wohnung/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Ein großer Spiegel gegenüber vom Fenster verdoppelt das Tageslicht – der vierte Trick für kleine Räume. Wie viele Quadratmeter hat dein kleinster Raum?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "28",
+   "datum": "2027-02-16",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Kleine Wohnung größer (Slider)",
+   "dateien": [
+    "posts/28_slider_kleine-wohnung/kleine_wohnung_1.jpg",
+    "posts/28_slider_kleine-wohnung/kleine_wohnung_2.jpg",
+    "posts/28_slider_kleine-wohnung/kleine_wohnung_3.jpg",
+    "posts/28_slider_kleine-wohnung/kleine_wohnung_4.jpg",
+    "posts/28_slider_kleine-wohnung/kleine_wohnung_5.jpg"
+   ],
+   "caption": "posts/28_slider_kleine-wohnung/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Weniger, aber größere Möbel wirken ruhiger als viele kleine – lieber ein großes Regal als drei kleine. Welches Möbel würdest du als Erstes tauschen?",
+   "kommentar_freigegeben": false
   }
  ]
 }
