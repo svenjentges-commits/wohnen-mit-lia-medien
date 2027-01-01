@@ -25,3 +25,10 @@ Claude führt den Kanal im Auftrag des Kontoinhabers. Diese Regeln gelten in jed
 ## Technik
 - Token: vom Netzwerk-Proxy für graph.facebook.com eingesetzt; im Code nur `proxy-injected`. Niemals Tokens in Dateien oder Chat schreiben.
 - Instagram-Nutzer-ID: 17841454819507569.
+
+## Content-Formel (ab Woche 2)
+- Reel-Aufbau: Hook (max. 10 Wörter, ein konkretes Problem, direkt) → kurze Erklärung/Mini-Geschichte in einfachen Sätzen → konkreter CTA (Speichern, Teilen an eine bestimmte Person oder Frage mit Antwortoptionen).
+- Jeder Beitrag hat ein Speicher-Argument (Maß, Regel, Checkliste) oder ein Teil-Argument („schick das jemandem, der …“).
+- Recycling: aus jedem Reel zusätzlich ein Slider und ein 7-Sekunden-Hook-Clip (Schnitt aus dem eigenen Video, nichts entfernen).
+- Social Proof nur mit echten Zahlen und echten Rückmeldungen; nie erfundene Nutzerzahlen, Zitate oder Ergebnisse.
+- Keine Kommentar-zu-DM-Automatik, kein Engagement-Bait, das Instagram abstraft („Like, wenn …“).
