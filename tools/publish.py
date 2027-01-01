@@ -58,6 +58,11 @@ def publish(post, ig, dry=False):
     mid = api('POST', f'{ig}/media_publish', creation_id=cid)['id']
     link = api('GET', mid, fields='permalink').get('permalink')
     print(f'  veröffentlicht: {link}')
+    if post.get('kommentar') and post.get('kommentar_freigegeben'):
+        try:
+            api('POST', f'{mid}/comments', message=post['kommentar']); print('  Bonus-Kommentar gesetzt')
+        except Exception as ex:
+            print(f'  Bonus-Kommentar fehlgeschlagen: {ex}')
     return {'nr': post['nr'], 'titel': post['titel'], 'media_id': mid, 'permalink': link,
             'zeit': datetime.datetime.now(ZoneInfo('Europe/Berlin')).isoformat(timespec='minutes')}
 
