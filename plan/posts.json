@@ -415,6 +415,102 @@
    "freigegeben": false,
    "kommentar": "📌 Bonus: Weniger, aber größere Möbel wirken ruhiger als viele kleine – lieber ein großes Regal als drei kleine. Welches Möbel würdest du als Erstes tauschen?",
    "kommentar_freigegeben": false
+  },
+  {
+   "nr": "29",
+   "datum": "2027-02-18",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Dekorieren ohne Bohren",
+   "dateien": [
+    "posts/29_reel_ohne-bohren/13_ohne_bohren.mp4"
+   ],
+   "caption": "posts/29_reel_ohne-bohren/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Bei Klebestreifen immer auf glatten, gestrichenen Wänden testen – auf Raufaser halten sie deutlich schlechter. Welche Wand willst du verschönern?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "30",
+   "datum": "2027-02-20",
+   "uhrzeit": "11:00",
+   "typ": "slider",
+   "titel": "Ohne Bohren (Slider)",
+   "dateien": [
+    "posts/30_slider_ohne-bohren/ohne_bohren_1.jpg",
+    "posts/30_slider_ohne-bohren/ohne_bohren_2.jpg",
+    "posts/30_slider_ohne-bohren/ohne_bohren_3.jpg",
+    "posts/30_slider_ohne-bohren/ohne_bohren_4.jpg",
+    "posts/30_slider_ohne-bohren/ohne_bohren_5.jpg"
+   ],
+   "caption": "posts/30_slider_ohne-bohren/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Eine Bilderleiste auf der Kommode statt an der Wand – so kannst du die Bilder jederzeit austauschen. Was steht bei dir auf der Kommode?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "31",
+   "datum": "2027-02-22",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Sofa-Check vor dem Kauf",
+   "dateien": [
+    "posts/31_reel_sofakauf/14_sofakauf.mp4"
+   ],
+   "caption": "posts/31_reel_sofakauf/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Miss auch die Diagonale des Sofas – passt die Höhe nicht durch die Tür, klappt es oft noch schräg. Hast du schon mal ein Möbel nicht reinbekommen? 😅",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "32",
+   "datum": "2027-02-24",
+   "uhrzeit": "18:30",
+   "typ": "slider",
+   "titel": "Sofa-Check (Slider)",
+   "dateien": [
+    "posts/32_slider_sofakauf/sofakauf_1.jpg",
+    "posts/32_slider_sofakauf/sofakauf_2.jpg",
+    "posts/32_slider_sofakauf/sofakauf_3.jpg",
+    "posts/32_slider_sofakauf/sofakauf_4.jpg",
+    "posts/32_slider_sofakauf/sofakauf_5.jpg"
+   ],
+   "caption": "posts/32_slider_sofakauf/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Setz dich im Laden mindestens fünf Minuten aufs Sofa, am besten in deiner typischen Fernsehhaltung. Die Sitztiefe entscheidet mehr als die Optik. Sitzt du lieber aufrecht oder lümmelst du?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "33",
+   "datum": "2027-02-26",
+   "uhrzeit": "18:30",
+   "typ": "reel",
+   "titel": "Esstischlampe richtig aufhängen",
+   "dateien": [
+    "posts/33_reel_esstischlampe/15_esstischlampe.mp4"
+   ],
+   "caption": "posts/33_reel_esstischlampe/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Der Lampenschirm sollte etwa halb bis zwei Drittel so breit sein wie der Tisch – sonst wirkt er verloren. Rund oder eckig, wie ist dein Esstisch?",
+   "kommentar_freigegeben": false
+  },
+  {
+   "nr": "34",
+   "datum": "2027-02-28",
+   "uhrzeit": "11:00",
+   "typ": "slider",
+   "titel": "Esstischlampe (Slider)",
+   "dateien": [
+    "posts/34_slider_esstischlampe/esstischlampe_1.jpg",
+    "posts/34_slider_esstischlampe/esstischlampe_2.jpg",
+    "posts/34_slider_esstischlampe/esstischlampe_3.jpg",
+    "posts/34_slider_esstischlampe/esstischlampe_4.jpg",
+    "posts/34_slider_esstischlampe/esstischlampe_5.jpg"
+   ],
+   "caption": "posts/34_slider_esstischlampe/caption.txt",
+   "freigegeben": false,
+   "kommentar": "📌 Bonus: Mit einem höhenverstellbaren Pendel oder einem Kabelkürzer kannst du die Höhe auch später noch anpassen. Hast du schon nachgemessen?",
+   "kommentar_freigegeben": false
   }
  ]
 }
